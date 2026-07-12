@@ -1,0 +1,6 @@
+├── login.html                ← RF 1 y 2
+├── alta_usuario.html         ← RF 3
+├── menu_principal.html       ← RF 3 (menú)
+├── captura_articulo.html     ← RF 4
+├── compra_articulos.html     ← RF 5 y 6
+├── carrito_compra.html       ← RF 7, 8, 9 y 10

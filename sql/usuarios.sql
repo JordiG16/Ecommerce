@@ -1,0 +1,12 @@
+CREATE DATABASE IF NOT EXISTS bdgu_2023630291;
+
+USE bdgu_2023630291;
+
+CREATE TABLE usuarios (
+    id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+    email VARCHAR(100) UNIQUE NOT NULL,
+    password VARCHAR(64) NOT NULL,
+    token VARCHAR(40),  
+    nombre VARCHAR(100) NOT NULL,
+    apellidos VARCHAR(100) NOT NULL
+); 
