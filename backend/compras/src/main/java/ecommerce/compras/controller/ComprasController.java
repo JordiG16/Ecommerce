@@ -80,4 +80,25 @@ public class ComprasController {
     return ResponseEntity.ok(respuesta);
     }
 
+
+    @GetMapping("/consulta_carrito")
+    public ResponseEntity<?> consultaCarrito(
+            @RequestParam Integer idUsuario,
+            @RequestParam String token) {
+
+        try {
+
+            return ResponseEntity.ok(
+                    comprasService.consultaCarrito(
+                            idUsuario,
+                            token));
+
+        } catch (RuntimeException e) {
+
+            return ResponseEntity
+                    .badRequest()
+                    .body(new ApiResponse(e.getMessage()));
+        }
+    }
+
 }

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Captura Artículo</title>
+
+<link rel="stylesheet" href="css/styles.css">
+
+</head>
+
+<body>
+
+<div class="contenedor">
+
+<h1>Captura de artículo</h1>
+
+<label>Nombre</label>
+
+<input
+id="nombre"
+type="text">
+
+<label>Descripción</label>
+
+<textarea
+id="descripcion"></textarea>
+
+<label>Precio</label>
+
+<input
+id="precio"
+type="number"
+step="0.01">
+
+<label>Cantidad</label>
+
+<input
+id="cantidad"
+type="number">
+
+<label>Fotografía</label>
+
+<input
+id="foto"
+type="file"
+accept="image/*">
+
+<br><br>
+
+<button id="btnGuardar">
+
+Guardar artículo
+
+</button>
+
+<button id="btnMenu">
+
+Menú
+
+</button>
+
+<p id="mensaje"></p>
+
+</div>
+
+<script src="js/api.js"></script>
+<script src="js/captura_articulo.js"></script>
+
+</body>
+</html>

@@ -21,5 +21,6 @@ public interface CarritoCompraRepository extends JpaRepository<CarritoCompra, Ca
             Integer idArticulo);
 
     void deleteByIdUsuario(Integer idUsuario);
+    
 
 }
